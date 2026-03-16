@@ -1,0 +1,1432 @@
+The primary objective of software maintenance is to:
+A. Develop new hardware
+B. Modify and improve existing software
+C. Replace operating systems
+D. Install new networks
+ANSWER: B
+
+Which maintenance type deals with fixing system faults?
+A. Corrective maintenance
+B. Perfective maintenance
+C. Preventive maintenance
+D. Adaptive maintenance
+ANSWER: A
+
+Adaptive maintenance occurs when:
+A. Hardware fails
+B. Environment changes
+C. Bugs appear
+D. Code is deleted
+ANSWER: B
+
+Perfective maintenance focuses on:
+A. Improving system performance
+B. Removing viruses
+C. Fixing syntax errors
+D. Hardware replacement
+ANSWER: A
+
+Preventive maintenance aims to:
+A. Add new features
+B. Reduce future risks
+C. Replace software
+D. Increase system size
+ANSWER: B
+
+Software evolution refers to:
+A. Development of new hardware
+B. Continuous modification of software systems
+C. Network configuration
+D. Data deletion
+ANSWER: B
+
+Legacy systems are often:
+A. Newly developed
+B. Based on modern languages
+C. Old but critical for business operations
+D. Temporary applications
+ANSWER: C
+
+Impact analysis helps to:
+A. Predict system changes effects
+B. Compile programs
+C. Execute software
+D. Install applications
+ANSWER: A
+
+Refactoring improves:
+A. External functionality
+B. Code structure
+C. Hardware speed
+D. Network reliability
+ANSWER: B
+
+A “code smell” indicates:
+A. Hardware problem
+B. Poor code structure
+C. Network failure
+D. Compilation error
+ANSWER: B
+
+Program comprehension helps developers to:
+A. Understand existing code
+B. Replace hardware
+C. Increase network bandwidth
+D. Delete databases
+ANSWER: A
+
+Software reuse reduces:
+A. Development effort
+B. Software reliability
+C. System performance
+D. Documentation
+ANSWER: A
+
+Reusable components are stored in:
+A. Component repository
+B. Hardware storage
+C. Network devices
+D. Database servers
+ANSWER: A
+
+Lehman’s law states that software systems must:
+A. Remain static
+B. Continuously evolve
+C. Never change
+D. Be deleted
+ANSWER: B
+
+Increasing complexity law suggests:
+A. Complexity grows over time
+B. Complexity decreases automatically
+C. Complexity remains constant
+D. Complexity disappears
+ANSWER: A
+
+Empirical studies in software evolution focus on:
+A. Observing real-world software systems
+B. Hardware experiments
+C. Network testing
+D. Database analysis
+ANSWER: A
+
+Practical implication of software evolution laws is:
+A. Continuous system maintenance
+B. Hardware replacement
+C. Network upgrades
+D. Disk formatting
+ANSWER: A
+
+COTS stands for:
+A. Commercial Off-The-Shelf
+B. Computer Operating Testing System
+C. Central Online Technology System
+D. Computer Organized Technical System
+ANSWER: A
+
+COTS-based systems are:
+A. Custom-built systems
+B. Ready-made commercial products
+C. Hardware devices
+D. Database tools
+ANSWER: B
+
+One challenge of COTS systems is:
+A. Limited modification capability
+B. High reliability
+C. Low cost
+D. Easy customization
+ANSWER: A
+
+Component-Based Software Engineering focuses on:
+A. Reusable software components
+B. Hardware design
+C. Network configuration
+D. Disk management
+ANSWER: A
+
+A component should ideally be:
+A. Independent
+B. Dependent
+C. Hardware specific
+D. Network specific
+ANSWER: A
+
+Component interface defines:
+A. Interaction with other components
+B. Hardware configuration
+C. Network structure
+D. Disk partitioning
+ANSWER: A
+
+Maintenance models describe:
+A. Maintenance processes
+B. Hardware installation
+C. Network setup
+D. Disk formatting
+ANSWER: A
+
+Reuse-oriented model emphasizes:
+A. Using existing components
+B. Writing new code only
+C. Removing software modules
+D. Hardware configuration
+ANSWER: A
+
+The staged model for closed source software describes:
+A. Maintenance phases
+B. Hardware phases
+C. Network stages
+D. Database stages
+ANSWER: A
+
+Change mini-cycle model includes:
+A. Analysis, design, implementation, testing
+B. Coding only
+C. Testing only
+D. Documentation only
+ANSWER: A
+
+Maintenance standards help ensure:
+A. Consistent processes
+B. Hardware quality
+C. Network reliability
+D. Disk storage
+ANSWER: A
+
+IEEE/EIA maintenance process provides:
+A. Maintenance guidelines
+B. Hardware specifications
+C. Network instructions
+D. Database structure
+ANSWER: A
+
+ISO/IEC 14764 standard relates to:
+A. Software maintenance
+B. Hardware manufacturing
+C. Network protocols
+D. Database design
+ANSWER: A
+
+Software configuration management controls:
+A. Software changes
+B. Hardware failures
+C. Network speed
+D. Disk capacity
+ANSWER: A
+
+SCM ensures:
+A. Version control
+B. Hardware maintenance
+C. Network security
+D. Disk partitioning
+ANSWER: A
+
+Version control systems help developers to:
+A. Track code changes
+B. Install operating systems
+C. Remove documentation
+D. Replace hardware
+ANSWER: A
+
+A configuration item may include:
+A. Source code
+B. Documentation
+C. Test cases
+D. All of the above
+ANSWER: D
+
+Configuration baseline refers to:
+A. Approved version of software
+B. Hardware version
+C. Network design
+D. Database schema
+ANSWER: A
+
+Change management ensures:
+A. Controlled system updates
+B. Hardware upgrades
+C. Network expansion
+D. Data deletion
+ANSWER: A
+
+Configuration audits verify:
+A. Correct implementation of changes
+B. Hardware installation
+C. Network speed
+D. Disk capacity
+ANSWER: A
+
+SCM improves:
+A. Traceability of changes
+B. Hardware performance
+C. Network bandwidth
+D. Disk storage
+ANSWER: A
+
+Maintenance cost is influenced by:
+A. Code complexity
+B. Documentation quality
+C. System size
+D. All of the above
+ANSWER: D
+
+Documentation helps in:
+A. Easier maintenance
+B. Hardware configuration
+C. Network installation
+D. Disk management
+ANSWER: A
+
+Software entropy refers to:
+A. Increasing disorder in software systems
+B. Hardware failure
+C. Network crash
+D. Disk damage
+ANSWER: A
+
+Program restructuring focuses on:
+A. Improving code structure
+B. Hardware replacement
+C. Network configuration
+D. Database removal
+ANSWER: A
+
+Data reengineering focuses on:
+A. Improving database structure
+B. Hardware design
+C. Network configuration
+D. Disk partitioning
+ANSWER: A
+
+Reverse engineering helps to:
+A. Recover design from code
+B. Delete code
+C. Compile programs
+D. Execute software
+ANSWER: A
+
+Forward engineering means:
+A. Developing software from design
+B. Deleting software modules
+C. Hardware design
+D. Network configuration
+ANSWER: A
+
+Software reengineering combines:
+A. Reverse and forward engineering
+B. Hardware and networking
+C. Database and hardware
+D. Network and storage
+ANSWER: A
+
+Maintenance teams are responsible for:
+A. Updating software systems
+B. Manufacturing hardware
+C. Installing networks
+D. Designing chips
+ANSWER: A
+
+Change requests are usually submitted by:
+A. Users
+B. Hardware vendors
+C. Network engineers
+D. Database managers
+ANSWER: A
+
+Maintenance planning ensures:
+A. Organized workflow
+B. Hardware replacement
+C. Network upgrade
+D. Disk partitioning
+ANSWER: A
+
+Software evolution helps organizations to:
+A. Adapt to changing requirements
+B. Delete systems
+C. Reduce software use
+D. Replace networks
+ANSWER: A
+
+One advantage of CBSE is:
+A. Increased productivity
+B. Increased hardware cost
+C. Reduced software quality
+D. Reduced maintainability
+ANSWER: A
+
+CBSE improves:
+A. Software reuse
+B. Hardware production
+C. Network bandwidth
+D. Disk storage
+ANSWER: A
+
+Component repositories store:
+A. Reusable components
+B. Hardware parts
+C. Network cables
+D. Disk drives
+ANSWER: A
+
+Software maintenance typically consumes:
+A. Majority of software lifecycle cost
+B. Very small cost
+C. No cost
+D. Hardware cost only
+ANSWER: A
+
+Software reengineering improves:
+A. Maintainability
+B. Hardware speed
+C. Network reliability
+D. Disk capacity
+ANSWER: A
+
+A well-structured system is easier to:
+A. Maintain
+B. Delete
+C. Compile
+D. Replace
+ANSWER: A
+
+System documentation should include:
+A. Design details
+B. Hardware diagrams
+C. Network cables
+D. Disk sectors
+ANSWER: A
+
+Testing during maintenance ensures:
+A. Correct system functionality
+B. Hardware reliability
+C. Network installation
+D. Disk formatting
+ANSWER: A
+
+Regression testing is used to:
+A. Ensure changes do not break existing features
+B. Delete old software
+C. Install hardware
+D. Configure networks
+ANSWER: A
+
+Software reuse leads to:
+A. Faster development
+B. Slower development
+C. Higher complexity
+D. More coding
+ANSWER: A
+
+Refactoring should be done:
+A. Regularly during development
+B. Only after system failure
+C. Only after deployment
+D. Never
+ANSWER: A
+
+Good software design improves:
+A. Maintainability
+B. Hardware speed
+C. Network strength
+D. Disk storage
+ANSWER: A
+
+Maintenance tools support:
+A. Bug tracking
+B. Hardware installation
+C. Network configuration
+D. Disk partitioning
+ANSWER: A
+
+Software maintenance requires:
+A. Skilled developers
+B. Hardware engineers
+C. Network technicians
+D. Disk managers
+ANSWER: A
+
+A modular system design promotes:
+A. Easy maintenance
+B. Hardware replacement
+C. Network upgrades
+D. Disk formatting
+ANSWER: A
+
+High cohesion in modules improves:
+A. Software maintainability
+B. Hardware performance
+C. Network bandwidth
+D. Disk usage
+ANSWER: A
+
+Low coupling between modules is desirable because it:
+A. Reduces dependency
+B. Increases complexity
+C. Decreases performance
+D. Increases hardware cost
+ANSWER: A
+
+Maintenance testing ensures:
+A. System stability after modifications
+B. Hardware installation
+C. Network configuration
+D. Disk management
+ANSWER: A
+
+Software reengineering may include:
+A. Code restructuring
+B. Data restructuring
+C. Documentation update
+D. All of the above
+ANSWER: D
+
+Software reuse libraries help developers to:
+A. Find reusable components
+B. Delete code
+C. Install hardware
+D. Configure networks
+ANSWER: A
+
+Configuration management helps teams to:
+A. Work collaboratively on code
+B. Replace hardware
+C. Upgrade networks
+D. Delete databases
+ANSWER: A
+
+Version control systems support:
+A. Team collaboration
+B. Hardware configuration
+C. Network setup
+D. Disk partitioning
+ANSWER: A
+
+Software evolution ensures that systems remain:
+A. Useful and relevant
+B. Static
+C. Deleted
+D. Obsolete
+ANSWER: A
+
+Maintenance process includes:
+A. Change request
+B. Impact analysis
+C. Implementation
+D. All of the above
+ANSWER: D
+
+The ultimate goal of software reengineering is to:
+A. Improve software quality and maintainability
+B. Delete software systems
+C. Replace hardware
+D. Reduce users
+ANSWER: A
+
+Software evolution refers to:
+A. Development of new hardware
+B. Continuous change of software after deployment
+C. Deleting old programs
+D. Testing only
+ANSWER: B
+
+Software maintenance is mainly performed:
+A. Before software delivery
+B. After software delivery
+C. During coding only
+D. During requirement analysis
+ANSWER: B
+
+Which phase consumes the largest cost in software lifecycle?
+A. Design
+B. Implementation
+C. Maintenance
+D. Testing
+ANSWER: C
+
+Software evolution occurs because:
+A. Technology never changes
+B. User requirements change
+C. Software never fails
+D. Hardware is constant
+ANSWER: B
+
+Corrective maintenance is performed to:
+A. Add new features
+B. Fix defects
+C. Improve documentation
+D. Improve performance
+ANSWER: B
+
+Adaptive maintenance is performed when:
+A. Bugs appear
+B. Environment changes
+C. Users request new reports
+D. System crashes
+ANSWER: B
+
+Perfective maintenance focuses on:
+A. Improving system performance
+B. Removing viruses
+C. Hardware replacement
+D. Network setup
+ANSWER: A
+
+Preventive maintenance aims to:
+A. Add new modules
+B. Prevent future problems
+C. Replace hardware
+D. Increase storage
+ANSWER: B
+
+Software evolution is mainly concerned with:
+A. Static systems
+B. Dynamic systems
+C. Hardware systems
+D. Network systems
+ANSWER: B
+
+The process of modifying software to improve its structure without changing functionality is:
+A. Refactoring
+B. Debugging
+C. Compilation
+D. Deployment
+ANSWER: A
+
+Software Evolution Models and Reengineering Concepts
+
+Software reengineering means:
+A. Rewriting the software completely
+B. Improving existing software system
+C. Deleting old systems
+D. Creating hardware
+ANSWER: B
+
+Reverse engineering is:
+A. Converting design to code
+B. Extracting knowledge from existing system
+C. Testing software
+D. Removing documentation
+ANSWER: B
+
+Forward engineering means:
+A. Developing software from design
+B. Removing modules
+C. Deleting code
+D. Rewriting documentation
+ANSWER: A
+
+The main goal of reengineering is:
+A. Destroy legacy systems
+B. Improve maintainability
+C. Increase hardware cost
+D. Reduce security
+ANSWER: B
+
+Restructuring focuses on:
+A. Hardware configuration
+B. Code structure improvement
+C. Network configuration
+D. Database deletion
+ANSWER: B
+
+Legacy Systems and Impact Analysis
+
+Legacy systems are:
+A. New software systems
+B. Old systems still in use
+C. Mobile applications
+D. Cloud software
+ANSWER: B
+
+Legacy systems are difficult to maintain because:
+A. They are well documented
+B. They use modern languages
+C. They are poorly documented
+D. They are simple
+ANSWER: C
+
+Impact analysis helps to:
+A. Identify system changes impact
+B. Delete data
+C. Install hardware
+D. Design networks
+ANSWER: A
+
+Legacy systems often contain:
+A. Structured documentation
+B. Outdated technologies
+C. Modern frameworks
+D. Cloud integration
+ANSWER: B
+
+Main risk in modifying legacy systems is:
+A. No users
+B. Unexpected system behavior
+C. Faster performance
+D. Increased security
+ANSWER: B
+
+Introduction to Refactoring
+
+Refactoring improves:
+A. Code structure
+B. Hardware speed
+C. Network bandwidth
+D. Disk storage
+ANSWER: A
+
+Refactoring does NOT change:
+A. Internal structure
+B. Code readability
+C. External behavior
+D. Maintainability
+ANSWER: C
+
+Example of refactoring is:
+A. Renaming variables
+B. Installing OS
+C. Creating hardware
+D. Network configuration
+ANSWER: A
+
+Refactoring helps in:
+A. Better maintainability
+B. Hardware performance
+C. Internet speed
+D. Disk storage
+ANSWER: A
+
+Bad code that needs refactoring is called:
+A. Code smell
+B. Code error
+C. Code crash
+D. Code bug
+ANSWER: A
+
+Program Comprehension and Software Reuse
+
+Program comprehension refers to:
+A. Understanding program logic
+B. Executing program
+C. Compiling program
+D. Installing program
+ANSWER: A
+
+Software reuse means:
+A. Using existing components again
+B. Writing new code
+C. Deleting code
+D. Testing software
+ANSWER: A
+
+Benefits of reuse include:
+A. Increased development time
+B. Reduced development cost
+C. Increased complexity
+D. Reduced reliability
+ANSWER: B
+
+Component libraries support:
+A. Software reuse
+B. Hardware development
+C. Network setup
+D. System deletion
+ANSWER: A
+
+Reusable components improve:
+A. Reliability
+B. Hardware usage
+C. Disk space
+D. Network traffic
+ANSWER: A
+
+Taxonomy and Classification of Software Maintenance
+
+Taxonomy refers to:
+A. Classification system
+B. Hardware setup
+C. Network design
+D. Database deletion
+ANSWER: A
+
+Corrective maintenance addresses:
+A. Faults
+B. Enhancements
+C. Environment changes
+D. Documentation
+ANSWER: A
+
+Adaptive maintenance deals with:
+A. System errors
+B. Environment changes
+C. User interface
+D. Hardware speed
+ANSWER: B
+
+Perfective maintenance improves:
+A. Performance and usability
+B. Hardware speed
+C. Database deletion
+D. Networking
+ANSWER: A
+
+Preventive maintenance reduces:
+A. Future failures
+B. Disk storage
+C. Network traffic
+D. User interaction
+ANSWER: A
+
+Maintenance Concepts and Maintained Product
+
+Maintained product refers to:
+A. Software under maintenance
+B. Hardware device
+C. Network device
+D. Operating system
+ANSWER: A
+
+Maintenance concepts include:
+A. Change management
+B. Hardware design
+C. Network installation
+D. Database removal
+ANSWER: A
+
+Maintained product characteristics include:
+A. Complexity
+B. Simplicity only
+C. No documentation
+D. No users
+ANSWER: A
+
+Maintenance effort increases when:
+A. Documentation is poor
+B. Documentation is clear
+C. Code is simple
+D. Design is modular
+ANSWER: A
+
+Maintained product quality affects:
+A. Maintenance cost
+B. Hardware cost
+C. Electricity cost
+D. Internet cost
+ANSWER: A
+
+Maintenance Organization Processes
+
+Maintenance team responsibilities include:
+A. Bug fixing
+B. Hardware manufacturing
+C. Network design
+D. Data deletion
+ANSWER: A
+
+Maintenance process includes:
+A. Change request
+B. Hardware setup
+C. Network configuration
+D. Disk formatting
+ANSWER: A
+
+Change requests are initiated by:
+A. Users
+B. Hardware vendors
+C. Network engineers
+D. Database admins
+ANSWER: A
+
+Maintenance planning ensures:
+A. Organized maintenance work
+B. Hardware supply
+C. Network setup
+D. Database removal
+ANSWER: A
+
+Documentation helps in:
+A. Easier maintenance
+B. Hardware configuration
+C. Network speed
+D. Disk usage
+ANSWER: A
+
+Laws of Software Evolution
+
+Lehman proposed:
+A. Laws of software evolution
+B. Laws of networking
+C. Hardware principles
+D. Database laws
+ANSWER: A
+
+Lehman’s first law is:
+A. Continuing change
+B. Static systems
+C. No change
+D. Hardware change
+ANSWER: A
+
+According to Lehman, software must:
+A. Continuously evolve
+B. Remain static
+C. Never change
+D. Be deleted
+ANSWER: A
+
+Increasing complexity law states:
+A. Complexity increases over time
+B. Complexity decreases
+C. Complexity disappears
+D. Complexity irrelevant
+ANSWER: A
+
+Lehman’s laws apply mainly to:
+A. Large software systems
+B. Small scripts
+C. Hardware systems
+D. Databases
+ANSWER: A
+
+Maintenance of COTS-Based Systems
+
+COTS stands for:
+A. Commercial Off-The-Shelf
+B. Computer Operating Technical System
+C. Central Operating Tool System
+D. Computer Output Testing System
+ANSWER: A
+
+COTS systems are:
+A. Ready-made software products
+B. Custom-built systems
+C. Hardware devices
+D. Networks
+ANSWER: A
+
+Advantage of COTS:
+A. Reduced development time
+B. Increased coding
+C. More testing
+D. Higher cost
+ANSWER: A
+
+Challenge of COTS maintenance:
+A. Limited control over source code
+B. Faster development
+C. Low cost
+D. Simple maintenance
+ANSWER: A
+
+COTS integration requires:
+A. Compatibility
+B. Hardware destruction
+C. Data deletion
+D. Network removal
+ANSWER: A
+
+Component-Based Software Engineering (CBSE)
+
+CBSE focuses on:
+A. Reusable components
+B. Hardware devices
+C. Network protocols
+D. Disk storage
+ANSWER: A
+
+Components are:
+A. Reusable software units
+B. Hardware chips
+C. Databases
+D. Networks
+ANSWER: A
+
+CBSE improves:
+A. Productivity
+B. Hardware cost
+C. Disk space
+D. Internet speed
+ANSWER: A
+
+CBSE supports:
+A. Software reuse
+B. Hardware development
+C. Network installation
+D. Data deletion
+ANSWER: A
+
+Component interface defines:
+A. Interaction with other components
+B. Hardware configuration
+C. Network connection
+D. Disk usage
+ANSWER: A
+
+Maintenance Models
+
+Maintenance models describe:
+A. Maintenance process flow
+B. Hardware installation
+C. Network design
+D. Disk storage
+ANSWER: A
+
+Reuse-oriented model emphasizes:
+A. Reusing existing components
+B. Writing new code
+C. Deleting code
+D. Testing only
+ANSWER: A
+
+Staged model for closed source software describes:
+A. Maintenance phases
+B. Hardware stages
+C. Network setup
+D. Database removal
+ANSWER: A
+
+Change mini-cycle model includes:
+A. Analysis, design, implementation, testing
+B. Hardware installation
+C. Network setup
+D. Disk formatting
+ANSWER: A
+
+Maintenance models help in:
+A. Structured maintenance process
+B. Hardware replacement
+C. Network speed improvement
+D. Disk storage
+ANSWER: A
+
+Maintenance Standards
+
+Maintenance standards ensure:
+A. Quality processes
+B. Hardware installation
+C. Network configuration
+D. Disk formatting
+ANSWER: A
+
+IEEE/EIA maintenance process defines:
+A. Maintenance guidelines
+B. Hardware standards
+C. Network protocols
+D. Disk management
+ANSWER: A
+
+ISO/IEC 14764 relates to:
+A. Software maintenance standard
+B. Hardware manufacturing
+C. Network security
+D. Database management
+ANSWER: A
+
+Maintenance standards improve:
+A. Consistency
+B. Hardware speed
+C. Disk storage
+D. Network bandwidth
+ANSWER: A
+
+Standards help organizations to:
+A. Follow best practices
+B. Delete data
+C. Install hardware
+D. Reduce users
+ANSWER: A
+
+Software Configuration Management
+
+Software Configuration Management (SCM) controls:
+A. Changes in software
+B. Hardware devices
+C. Network speed
+D. Disk storage
+ANSWER: A
+
+SCM ensures:
+A. Version control
+B. Hardware control
+C. Network control
+D. Disk control
+ANSWER: A
+
+Version control systems help to:
+A. Track changes in code
+B. Install hardware
+C. Remove networks
+D. Delete data
+ANSWER: A
+
+Configuration item is:
+A. Managed software artifact
+B. Hardware chip
+C. Network device
+D. Disk partition
+ANSWER: A
+
+SCM improves:
+A. Traceability
+B. Hardware speed
+C. Disk space
+D. Network bandwidth
+ANSWER: A
+
+Software configuration management primarily deals with:
+A. Hardware maintenance
+B. Controlling software changes
+C. Network management
+D. Data storage
+ANSWER: B
+
+The main objective of impact analysis is to:
+A. Predict cost of hardware
+B. Identify consequences of software changes
+C. Install new software
+D. Improve network speed
+ANSWER: B
+
+Program comprehension is required mainly for:
+A. Software maintenance
+B. Hardware installation
+C. Network configuration
+D. System shutdown
+ANSWER: A
+
+A legacy system often uses:
+A. Modern frameworks
+B. Outdated technologies
+C. Cloud-native tools
+D. Mobile platforms
+ANSWER: B
+
+Software reuse reduces:
+A. Development time
+B. Code complexity
+C. Cost of development
+D. All of the above
+ANSWER: D
+
+Which activity helps understand existing system architecture?
+A. Reverse engineering
+B. Compilation
+C. Execution
+D. Testing
+ANSWER: A
+
+Refactoring is mainly applied to improve:
+A. Code readability
+B. Hardware speed
+C. Network bandwidth
+D. System shutdown
+ANSWER: A
+
+Software maintenance requests are often initiated by:
+A. End users
+B. Hardware vendors
+C. Network engineers
+D. Database administrators
+ANSWER: A
+
+Perfective maintenance focuses on:
+A. Performance improvement
+B. Error correction
+C. Hardware upgrades
+D. Virus removal
+ANSWER: A
+
+Preventive maintenance aims to:
+A. Reduce future failures
+B. Replace hardware
+C. Remove software modules
+D. Increase system size
+ANSWER: A
+
+Lehman’s law of continuing change states that:
+A. Systems must change or become less useful
+B. Systems never change
+C. Systems improve automatically
+D. Systems decrease in complexity
+ANSWER: A
+
+The complexity of software increases over time according to:
+A. Lehman’s law
+B. Brooks law
+C. Moore’s law
+D. Murphy’s law
+ANSWER: A
+
+A software component should be:
+A. Independent and reusable
+B. Dependent on hardware
+C. Network specific
+D. Database dependent
+ANSWER: A
+
+CBSE stands for:
+A. Component Based Software Engineering
+B. Computer Based Software Environment
+C. Central Binary Software Engine
+D. Computer Binary System Engineering
+ANSWER: A
+
+Reuse-oriented model promotes:
+A. Using existing software components
+B. Creating new hardware
+C. Removing code
+D. Testing networks
+ANSWER: A
+
+A maintained product refers to:
+A. Software under modification
+B. Hardware system
+C. Network device
+D. Database server
+ANSWER: A
+
+Maintenance documentation helps in:
+A. Understanding system design
+B. Increasing hardware cost
+C. Deleting data
+D. Removing code
+ANSWER: A
+
+COTS products are usually:
+A. Custom built
+B. Commercial ready-made products
+C. Hardware only
+D. Open-source tools
+ANSWER: B
+
+One disadvantage of COTS systems is:
+A. Limited customization
+B. High reliability
+C. Lower cost
+D. Faster deployment
+ANSWER: A
+
+Impact analysis is performed before:
+A. Implementing changes
+B. Writing documentation
+C. Testing hardware
+D. Deploying networks
+ANSWER: A
+
+Software evolution is necessary due to:
+A. Changing user requirements
+B. Stable environment
+C. Fixed technology
+D. Static business needs
+ANSWER: A
+
+Which activity identifies dependencies in code?
+A. Impact analysis
+B. Compilation
+C. Execution
+D. Debugging
+ANSWER: A
+
+Program comprehension involves:
+A. Understanding program structure
+B. Writing new programs
+C. Installing software
+D. Deleting code
+ANSWER: A
+
+Software reuse improves:
+A. Reliability
+B. Development speed
+C. Productivity
+D. All of the above
+ANSWER: D
+
+A major goal of software reengineering is:
+A. Improve maintainability
+B. Remove users
+C. Delete databases
+D. Remove testing
+ANSWER: A
+
+Maintenance Models and Processes
+
+The change mini-cycle model includes:
+A. Analysis, design, implementation, testing
+B. Coding only
+C. Deployment only
+D. Documentation only
+ANSWER: A
+
+Maintenance models describe:
+A. How maintenance activities are organized
+B. Hardware installation
+C. Network architecture
+D. Data storage
+ANSWER: A
+
+Maintenance planning ensures:
+A. Organized workflow
+B. Hardware purchase
+C. Network speed
+D. Disk formatting
+ANSWER: A
+
+The staged model for closed source software explains:
+A. Maintenance phases
+B. Hardware stages
+C. Database stages
+D. Network stages
+ANSWER: A
+
+Maintenance cost is influenced by:
+A. Code complexity
+B. Documentation quality
+C. System size
+D. All of the above
+ANSWER: D
+
+Software maintenance activities include:
+A. Modification
+B. Testing
+C. Documentation updates
+D. All of the above
+ANSWER: D
+
+A maintenance organization should maintain:
+A. Change logs
+B. Hardware registers
+C. Network diagrams
+D. Power supplies
+ANSWER: A
+
+Software maintenance standards ensure:
+A. Quality processes
+B. Hardware configuration
+C. Network setup
+D. Disk partitioning
+ANSWER: A
+
+IEEE/EIA maintenance process provides:
+A. Standard guidelines
+B. Hardware instructions
+C. Network protocols
+D. Database setup
+ANSWER: A
+
+ISO/IEC 14764 standard relates to:
+A. Software maintenance
+B. Hardware design
+C. Networking
+D. Data encryption
+ANSWER: A
+
+Software Configuration Management
+
+SCM ensures proper:
+A. Version control
+B. Hardware control
+C. Network control
+D. Disk management
+ANSWER: A
+
+Version control systems help developers to:
+A. Track changes
+B. Delete code
+C. Remove users
+D. Install hardware
+ANSWER: A
+
+A configuration item may include:
+A. Source code
+B. Documentation
+C. Test cases
+D. All of the above
+ANSWER: D
+
+SCM improves:
+A. Traceability
+B. Hardware performance
+C. Network speed
+D. Disk capacity
+ANSWER: A
+
+Change management is part of:
+A. Software configuration management
+B. Hardware maintenance
+C. Network security
+D. Database management
+ANSWER: A
+
+Baseline in SCM refers to:
+A. Approved version of software
+B. Hardware configuration
+C. Network architecture
+D. Database schema
+ANSWER: A
+
+Configuration audit verifies:
+A. Correct implementation of changes
+B. Hardware speed
+C. Network stability
+D. Disk capacity
+ANSWER: A
+
+Configuration management tools include:
+A. Git
+B. SVN
+C. CVS
+D. All of the above
+ANSWER: D
+
+SCM helps teams by:
+A. Managing software versions
+B. Removing documentation
+C. Deleting files
+D. Installing hardware
+ANSWER: A
+
+A configuration baseline ensures:
+A. Controlled software changes
+B. Faster networks
+C. More storage
+D. Hardware reliability
+ANSWER: A
+
+Advanced Concepts
+
+Evolution of software systems is driven by:
+A. User needs
+B. Technology changes
+C. Business changes
+D. All of the above
+ANSWER: D
+
+Software entropy refers to:
+A. Increasing disorder in software systems
+B. Hardware failure
+C. Network instability
+D. Disk fragmentation
+ANSWER: A
+
+Large software systems tend to:
+A. Become more complex over time
+B. Become simpler automatically
+C. Remain static
+D. Stop evolving
+ANSWER: A
+
+Documentation helps developers to:
+A. Understand software design
+B. Improve hardware speed
+C. Install networks
+D. Increase storage
+ANSWER: A
+
+Software evolution requires:
+A. Continuous updates
+B. Continuous testing
+C. Continuous improvement
+D. All of the above
+ANSWER: D
+
